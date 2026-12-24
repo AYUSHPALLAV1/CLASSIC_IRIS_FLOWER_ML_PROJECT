@@ -16,3 +16,7 @@ The evaluator reads iris.csv from the installed package and uses the Python stan
 ## Notebook
 
 Install jupyterlab, pandas, matplotlib, numpy and seaborn alongside scikit-learn. Run `python -m jupyterlab classic-iris-dataset.ipynb`, restart the kernel and run cells in order. Compare confusion matrices across repeated splits before selecting a model.
+
+## Repeated evaluation
+
+Run `python compare.py` in the baseline environment. Each classifier uses the same five repeats of stratified five-fold cross-validation. Standardization is fitted within each training fold. The printed standard deviations describe dispersion across correlated folds and should not be read as confidence intervals. Rows are split by index, so identical measurements may occur on both sides.
